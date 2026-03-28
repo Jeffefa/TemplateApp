@@ -1,0 +1,1 @@
+Incluir as imagens nessa pasta.
